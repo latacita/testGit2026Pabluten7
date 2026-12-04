@@ -6,3 +6,17 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+
+10      code herramientas.txt y pongo *** al final
+
+11      git stash
+        git checkout master
+
+12      git push -u origin DatosPersonales
+
+13      git log --oneline master --not DatosPersonales      //Da vacio asiq seria fast-forward
+        git log --oneline master --not Herramientas         //Da vacio asiq seria fast-forward
+
+14      code bitacora.txt
+        git add bitacora.txt herramientas.txt
+        git commit -m "Paso 14"
