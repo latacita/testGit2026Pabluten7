@@ -19,3 +19,10 @@
 9       code bitacora.txt   y la amplio
         git add bitacora.txt herramientas.txt
         git commit -m "Paso 9"
+
+15      git checkout Herramientas
+
+16      git stash apply
+        git code . y edito la bitacora
+        git add herramientas.txt bitacora.txt
+        git commit -m "Paso 16"
