@@ -1,8 +1,16 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Casal Tejerina, Pablo                %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+
+1       git clone URL
+
+2       git checkout -b DatosPersonales
+
+3       code DatosPrueba.txt y lo relleno
+        
+4        code bitacora.txt y lo relleno
