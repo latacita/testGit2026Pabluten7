@@ -18,5 +18,5 @@
         git log --oneline master --not Herramientas         //Da vacio asiq seria fast-forward
 
 14      code bitacora.txt
-        git add bitacora.txt herramientas.txt
+        git add bitacora.txt
         git commit -m "Paso 14"
