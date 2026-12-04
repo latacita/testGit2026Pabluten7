@@ -1,13 +1,21 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Casal Tejerina, Pablo                %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
 
 
+
+1       git clone URL
+
+2       git checkout -b DatosPersonales
+
+3       code DatosPrueba.txt y lo relleno
+        
+4        code bitacora.txt y lo relleno
 
 
 5       git add bitacora.txt
@@ -44,3 +52,16 @@
         git add herramientas.txt bitacora.txt
         git commit -m "Paso 16"
 
+17      git checkout master
+
+18      git log --oneline master --not Herramientas           //Recursiva por naturaleza
+        git merge Herramientas y resulevo conflicto a mano
+        git add bitacora.txt
+        git commit -m "Arreglo conflicto A"
+
+19      git log --oneline master --not Datospersonales        //recursiva por naturaleza
+        git merge Herramientas y resulevo conflicto a mano
+
+20      code bitacora
+        git add bitacora.txt datosPrueba.txt
+        git commit -m "Paso 20"
