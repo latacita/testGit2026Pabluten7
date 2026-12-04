@@ -65,3 +65,23 @@
 20      code bitacora
         git add bitacora.txt datosPrueba.txt
         git commit -m "Paso 20"
+
+21      git tag FusionTerminada master
+
+22      git push origin master                          //Da error, solucion a continuacion
+
+        //solucioin
+        git fetch origin
+        git merge origin/master                         //no lo pide pero recursiva
+        code DatosPrueba.txt y resuelvo conflicto
+        git add DatosPrueba.txt
+        git commmit -m "resuelvo conflixto paso 22"
+
+        git push origin master
+        git push origin FusionTerminada
+
+
+23      git add bitacora.txt
+        git commit -m "Paso 23"
+        git push origin --all
+        git push origin --tags
