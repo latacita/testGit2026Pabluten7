@@ -6,3 +6,16 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+
+5       git add bitacora.txt
+        git commit -m "Paso 5"
+
+6       git checkout master
+
+7       git checkout -b Herramientas
+
+8       code . y creo el archivo y lo relleno
+
+9       code bitacora.txt   y la amplio
+        git add bitacora.txt herramientas.txt
+        git commit -m "Paso 9"
